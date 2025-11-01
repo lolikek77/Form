@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <form name="contact-form">
+            <label for="Tel">Номер телефона</label>
+            <input type="tel" placeholder="Введите телефон" id="Tel">
+
+            <label for="name">Имя</label>
+            <input type="text" placeholder="Введите имя" id="name">
+
+            <label for="email">Почта</label>
+            <input type="email" placeholder="Введите почту" id="email">
+
+            <select name="city">
+                <option>
+                    Введите город
+                </option>
+                <option value="kzn">
+                   Казань
+                </option>
+                <option value="msk">
+                    Москва
+                </option>
+            </select>
+
+            <label for="vos">Возраст(от 16 до 45)</label>
+            <input type="number" min="16" max="45" id="vos">
+
+            <label for="Konf">Конфиденциальность</label>
+            <input type="checkbox" id="Konf">
+
+            <input type="submit" value="Отправить">
+             <input type="reset" value="Очистить">
+        </form>
+    </body>
+</html>
